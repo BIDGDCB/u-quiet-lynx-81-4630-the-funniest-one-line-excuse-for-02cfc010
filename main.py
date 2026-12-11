@@ -1,4 +1,10 @@
-"""Write the entry text to /output/entry.txt."""
+"""Write the entry text to /output/entry.txt.
+
+Craft note: the joke turns a familiar GPS detour into a tour of past
+decisions, so the punchline lands as self-deprecation rather than blame.
+The entry text itself is fixed; this module only validates its length
+and writes it out unchanged.
+"""
 
 import os
 from pathlib import Path
